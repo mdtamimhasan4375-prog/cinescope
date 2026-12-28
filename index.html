@@ -1,0 +1,29 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Movie database, ratings & reviews — CineScope</title><meta name="description" content="CineScope: browse, rate and review the films you love, follow the Top 25 chart and keep your own cinema diary."><link rel="stylesheet" href="style.css"></head>
+<body data-page="home"><main>
+<section class="hero"><div class="hero-bg"><img src="images/hero-cinema.jpg" alt="Audience in a dark cinema watching the big screen"></div>
+<div class="wrap"><div class="eyebrow">The movie database for people who stay for the credits</div>
+<h1>Every film.<br>Every rating.<br><span class="amber">Your cinema.</span></h1>
+<p class="lead">Browse a hand-built catalogue of beloved films, follow the Top 25 chart as it moves, rate what you watch and keep a diary worth rereading.</p>
+<div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:26px"><a class="btn" href="movies.html">Browse movies</a><a class="btn ghost" href="charts.html">★ See the Top 25</a></div>
+<div class="stats">
+<div class="stat"><b data-count="25">0</b><span>Films in the catalogue</span></div>
+<div class="stat"><b data-count="6400000">0</b><span>Member votes counted</span></div>
+<div class="stat"><b data-count="184000">0</b><span>Registered cinephiles</span></div>
+<div class="stat"><b data-count="92000">0</b><span>Reviews published</span></div></div>
+</div></section>
+<section><div class="wrap"><div class="sec-head"><div><div class="eyebrow">Climbing the chart</div><h2>Trending this week</h2></div>
+<a class="btn ghost sm" href="charts.html">Full chart →</a></div><div class="strip" id="trendingStrip"></div></div></section>
+<section style="background:var(--bg2)"><div class="wrap"><div class="sec-head"><div><div class="eyebrow">The very best</div><h2>Top rated of all time</h2></div>
+<a class="btn ghost sm" href="movies.html">Browse all 25 →</a></div><div class="grid" id="topRated"></div></div></section>
+<section><div class="wrap"><div class="sec-head"><div><div class="eyebrow">Follow your mood</div><h2>Browse by genre</h2></div></div>
+<div class="grid" id="genreTiles"></div></div></section>
+<section style="background:var(--bg2)"><div class="wrap"><div class="sec-head"><div><div class="eyebrow">Member voices</div><h2>Latest reviews</h2></div>
+<a class="btn ghost sm" href="signup.html">Write yours →</a></div><div class="grid2" id="latestReviews"></div>
+<div class="sec-head" style="margin-top:44px"><div><div class="eyebrow">The chart</div><h2>Top 5 right now</h2></div>
+<a class="btn ghost sm" href="charts.html">See all 25 →</a></div><div id="chartTeaser"></div></div></section>
+<section><div class="wrap"><div class="banner"><img src="images/popcorn.jpg" alt="A hand reaching into a tub of popcorn at the cinema">
+<div class="cap"><div class="eyebrow">CineScope Premium</div><h2>For the truly film-obsessed</h2>
+<p style="margin:8px 0 16px;max-width:48ch">Advanced charts, unlimited lists, diary exports, director Q&amp;As and our printed annual almanac — from ৳349 a month.</p>
+<div><a class="btn" href="pricing.html">Explore Premium</a> <a class="btn ghost" href="lists.html">Curated lists</a></div></div></div></div></section>
+</main><script src="app.js"></script></body></html>

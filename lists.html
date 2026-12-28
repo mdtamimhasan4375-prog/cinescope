@@ -1,0 +1,19 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Curated lists — CineScope</title><meta name="description" content="Editor-curated film lists, plus build and save your own CineScope lists."><link rel="stylesheet" href="style.css"></head>
+<body data-page="lists"><main>
+<section><div class="wrap"><div class="eyebrow">Programmed like a festival</div>
+<h1 style="font-size:clamp(2rem,4.5vw,3.2rem)">Curated lists</h1>
+<p class="muted" style="margin:12px 0 26px;max-width:62ch">Our editors programme these lists the way a festival programmes a season — with intent. Then build your own and keep it in your cinema.</p>
+<div class="grid2" id="curatedLists"></div></div></section>
+<section style="background:var(--bg2)"><div class="wrap">
+<div class="sec-head"><div><div class="eyebrow">Your programme</div><h2>My lists</h2></div></div>
+<div class="grid2" id="myLists"></div>
+<div class="card" style="margin-top:30px"><div class="body"><h3 style="margin-bottom:16px">Create your own list</h3>
+<form id="listForm">
+<div class="field"><label for="listTitle">List title</label><input id="listTitle" maxlength="70" required></div>
+<div class="field"><label for="listDesc">What ties these films together?</label><input id="listDesc" maxlength="160"></div>
+<div class="field"><label>Pick your films (at least two)</label><div class="picker" id="filmPicker"></div>
+<p class="err" id="listErr"></p></div>
+<button class="btn" type="submit">Save my list</button></form></div></div>
+</div></section>
+</main><script src="app.js"></script></body></html>

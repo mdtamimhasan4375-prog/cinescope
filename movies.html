@@ -1,0 +1,18 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Browse movies — CineScope</title><meta name="description" content="Search and filter the CineScope catalogue by genre, decade, language and rating."><link rel="stylesheet" href="style.css"></head>
+<body data-page="movies"><main>
+<section><div class="wrap"><div class="eyebrow">The catalogue</div><h1 style="font-size:clamp(2rem,4.5vw,3.2rem)">Browse movies</h1>
+<p class="muted" style="margin:12px 0 26px;max-width:62ch">Twenty-five films across continents and decades — from Bangla river dramas to neon-soaked crime. Search by title, director or actor, then narrow it down.</p>
+<div class="toolbar">
+<span class="grow"><input id="fSearch" type="search" aria-label="Search films, directors or actors"></span>
+<select id="fGenre" aria-label="Genre"></select>
+<select id="fDecade" aria-label="Decade"><option value="">All decades</option><option value="2010">2010s</option><option value="2020">2020s</option></select>
+<select id="fLang" aria-label="Language"></select>
+<select id="fRating" aria-label="Minimum rating"><option value="0">Any rating</option><option value="8">★ 8.0 &amp; up</option><option value="8.5">★ 8.5 &amp; up</option><option value="8.8">★ 8.8 &amp; up</option><option value="9">★ 9.0 &amp; up</option></select>
+<select id="fSort" aria-label="Sort by"><option value="rating">Sort: Top rated</option><option value="year">Sort: Newest</option><option value="title">Sort: Title A–Z</option><option value="votes">Sort: Most votes</option></select>
+<button class="btn sm on" id="viewGrid" type="button">▦ Grid</button>
+<button class="btn sm ghost" id="viewList" type="button">☰ List</button>
+</div>
+<p class="meta" id="resultCount" style="margin-bottom:16px"></p>
+<div class="grid" id="movieGrid"></div></div></section>
+</main><script src="app.js"></script></body></html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CineScope Premium — CineScope</title><meta name="description" content="Premium plans with bKash, Nagad and card checkout."><link rel="stylesheet" href="style.css"></head>
+<body data-page="pricing"><main>
+<section><div class="wrap"><div class="eyebrow">CineScope Premium</div>
+<h1 style="font-size:clamp(2rem,4.5vw,3.2rem)">Stay for the credits,<br><span class="amber">in style.</span></h1>
+<p class="muted" style="margin:14px 0 30px;max-width:62ch">Advanced charts, unlimited lists, diary exports, director Q&amp;As and the printed almanac. Pay with bKash, Nagad or card — use promo code <b class="amber">CINE20</b> for 20% off.</p>
+<div id="premiumStatus"></div>
+<div class="grid" id="planGrid" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr))"></div>
+</div></section>
+<section style="background:var(--bg2);padding-top:44px"><div class="wrap" id="checkoutWrap">
+<div class="sec-head"><div><div class="eyebrow">Checkout</div><h2>Complete your membership</h2></div></div>
+<div class="grid2" style="align-items:start">
+<div class="card"><div class="body"><form id="checkoutForm">
+<div class="field"><label for="coName">Full name</label><input id="coName" required></div>
+<div class="field"><label for="coEmail">Email for your receipt</label><input id="coEmail" type="email" required></div>
+<div class="field"><label>Payment method</label>
+<label class="pay-opt sel"><input type="radio" name="paymethod" value="bkash" checked><span><b>bKash</b><br><span class="meta">Pay from your bKash account</span></span></label>
+<label class="pay-opt"><input type="radio" name="paymethod" value="nagad"><span><b>Nagad</b><br><span class="meta">Pay from your Nagad account</span></span></label>
+<label class="pay-opt"><input type="radio" name="paymethod" value="card"><span><b>Card</b><br><span class="meta">Visa, Mastercard and local bank cards</span></span></label></div>
+<div class="field" id="mobileField"><label for="coMobile" id="mobileLabel">bKash account number</label><input id="coMobile" inputmode="numeric" maxlength="11"></div>
+<div id="cardFields" style="display:none">
+<div class="field"><label for="coCard">Card number</label><input id="coCard" inputmode="numeric" maxlength="19"></div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
+<div class="field"><label for="coExpiry">Expiry (MM/YY)</label><input id="coExpiry" maxlength="5"></div>
+<div class="field"><label for="coCvc">CVC</label><input id="coCvc" inputmode="numeric" maxlength="3"></div></div></div>
+<div class="field"><label for="promoCode">Promo code</label>
+<div style="display:flex;gap:8px"><input id="promoCode" style="flex:1"><button class="btn ghost" type="button" id="promoBtn">Apply</button></div>
+<p class="meta" id="promoMsg" style="margin-top:6px"></p></div>
+<p class="err" id="coErr"></p>
+<button class="btn wide" type="submit" id="payBtn">Pay &amp; go Premium</button>
+<p class="meta" style="margin-top:12px;text-align:center">Cancel monthly or yearly anytime from your dashboard. Receipts by email.</p>
+</form></div></div>
+<div class="card"><div class="body"><h3 style="margin-bottom:14px">Order summary</h3><div id="orderSummary"></div>
+<hr style="border:0;border-top:1px solid var(--line);margin:20px 0">
+<h3 style="margin-bottom:10px">Every plan includes</h3>
+<p class="muted">★ Ad-free browsing<br>★ Members-only review badge<br>★ Advanced chart filters<br>★ Unlimited lists &amp; diary exports<br>★ Early festival coverage</p>
+</div></div></div></div></section>
+</main><script src="app.js"></script></body></html>
